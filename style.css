@@ -179,3 +179,10 @@ footer{
     background-color: white;
     color: black;
 }
+
+@media (min-width:1440px;){
+    body{
+        font-family: 'Arial';
+        width: 1440px;
+    }
+}
